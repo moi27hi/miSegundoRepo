@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Acceso a datos. Por ahora en memoria; aquí irá SQLite con EF Core. -->
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>InventarioContable.Data</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\InventarioContable.Core\InventarioContable.Core.csproj" />
+  </ItemGroup>
+
+</Project>

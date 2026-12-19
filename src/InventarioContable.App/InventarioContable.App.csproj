@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Interfaz de escritorio (WPF). Solo se ejecuta en Windows. -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <RootNamespace>InventarioContable.App</RootNamespace>
+    <AssemblyName>InventarioContable</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\InventarioContable.Core\InventarioContable.Core.csproj" />
+    <ProjectReference Include="..\InventarioContable.Data\InventarioContable.Data.csproj" />
+  </ItemGroup>
+
+</Project>
