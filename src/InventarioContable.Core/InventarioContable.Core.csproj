@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Lógica de negocio: entidades y reglas. No depende de la interfaz ni de la base de datos. -->
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>InventarioContable.Core</RootNamespace>
+  </PropertyGroup>
+
+</Project>

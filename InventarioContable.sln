@@ -1,0 +1,50 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{CB762D93-9D5B-4EF2-9132-E8D03272584E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InventarioContable.Core", "src\InventarioContable.Core\InventarioContable.Core.csproj", "{73595ABC-947D-4328-9DFB-C7543A4A72B1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InventarioContable.Data", "src\InventarioContable.Data\InventarioContable.Data.csproj", "{46BBED12-E609-4158-B564-8644FADAAF21}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{C78526B7-8D39-4B43-86FA-A7953EEDEBF6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InventarioContable.Tests", "tests\InventarioContable.Tests\InventarioContable.Tests.csproj", "{9BE21090-DD20-4E27-AC5B-D2677A69B59D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InventarioContable.App", "src\InventarioContable.App\InventarioContable.App.csproj", "{1E828B74-DBBF-4A42-B2DF-E181028060AC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{73595ABC-947D-4328-9DFB-C7543A4A72B1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{73595ABC-947D-4328-9DFB-C7543A4A72B1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{73595ABC-947D-4328-9DFB-C7543A4A72B1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{73595ABC-947D-4328-9DFB-C7543A4A72B1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{46BBED12-E609-4158-B564-8644FADAAF21}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{46BBED12-E609-4158-B564-8644FADAAF21}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{46BBED12-E609-4158-B564-8644FADAAF21}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{46BBED12-E609-4158-B564-8644FADAAF21}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9BE21090-DD20-4E27-AC5B-D2677A69B59D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9BE21090-DD20-4E27-AC5B-D2677A69B59D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9BE21090-DD20-4E27-AC5B-D2677A69B59D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9BE21090-DD20-4E27-AC5B-D2677A69B59D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1E828B74-DBBF-4A42-B2DF-E181028060AC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1E828B74-DBBF-4A42-B2DF-E181028060AC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1E828B74-DBBF-4A42-B2DF-E181028060AC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1E828B74-DBBF-4A42-B2DF-E181028060AC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{73595ABC-947D-4328-9DFB-C7543A4A72B1} = {CB762D93-9D5B-4EF2-9132-E8D03272584E}
+		{46BBED12-E609-4158-B564-8644FADAAF21} = {CB762D93-9D5B-4EF2-9132-E8D03272584E}
+		{9BE21090-DD20-4E27-AC5B-D2677A69B59D} = {C78526B7-8D39-4B43-86FA-A7953EEDEBF6}
+		{1E828B74-DBBF-4A42-B2DF-E181028060AC} = {CB762D93-9D5B-4EF2-9132-E8D03272584E}
+	EndGlobalSection
+EndGlobal
